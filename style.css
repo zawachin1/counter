@@ -1,0 +1,55 @@
+/* ===== Webサイト全体のスタイル ===== */
+/* html */
+html {
+  height: 100%;
+  scroll-behavior:smooth;
+}
+
+/* body */
+body {
+  font-family: sans-serif;
+  height: 100%;
+  margin: 0;
+  background-image:url(yasai.jpg);
+  background-position: flex;
+}
+h1 {
+    text-align: center;
+    font-size: 3.5rem;
+    font-weight: bold;
+
+    background: linear-gradient(
+        90deg,
+        #ffffff,
+        #4682b4,
+        #ffffff
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    letter-spacing: 4px;
+    margin-bottom: 40px;
+}
+.container{
+    display: flex;
+    justify-content: center; /* 中央揃え */
+    align-items: flex-start;
+    gap: 30px;               /* カード間の余白 */
+    padding: 30px;
+}
+.counter {
+    width: 280px;
+    padding: 20px;
+    text-align: center;
+
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(12px);
+
+    border-radius: 25px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+}
+
+.counter img{
+ width: 200px;
+}
